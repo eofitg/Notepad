@@ -65,3 +65,19 @@ Line 1\\
 Line 2
 \end{pmatrix}
 $$
+
+### 文本上下加文本
+
+上加 `\overset{上面的内容}{目标文本}`
+
+`\overset{\alpha}{\sim}` $\overset{\alpha}{\sim}$
+
+下加 `\underset{下面的内容}{目标文本}`
+
+```markdown
+\underset{downtext}{\overset{overtext}{TEXT}}
+```
+
+$$
+\underset{downtext}{\overset{overtext}{TEXT}}
+$$
