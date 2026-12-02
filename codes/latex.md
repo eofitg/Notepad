@@ -1,8 +1,20 @@
+### 特殊头
+
+尖头 `\hat{}`
+
+$\hat{\beta_0}$
+
+飘号头 `\tilde{}` `\widetilde{}` 
+
+$\tilde{e_t}$ $\widetilde{e_{t-1}}$
+
 ### 加粗 `\textbf{}`
 
 `\bold{}` 或许能用，但不是适配性最好的方案
 
 对数学公式应使用 `\mathbf{}`
+
+$\textbf{ABCD}$
 
 ### 无限 `\infty`
 
