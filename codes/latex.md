@@ -44,11 +44,13 @@ Line 2
 \end{matrix}\right.
 ```
 
-$X=
+$
+X=
 \left\{\begin{matrix}
 Line 1\\
 Line 2
-\end{matrix}\right.$
+\end{matrix}\right.
+$
 
 ### 双括号包裹矩阵
 
