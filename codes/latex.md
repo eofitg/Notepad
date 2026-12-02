@@ -1,12 +1,8 @@
 ### 特殊头
 
-尖头 `\hat{}`
+尖头 `\hat{}`：$\hat{\beta_0}$
 
-$\hat{\beta_0}$
-
-飘号头 `\tilde{}` `\widetilde{}` 
-
-$\tilde{e_t}$ $\widetilde{e_{t-1}}$
+飘号头 `\tilde{}` `\widetilde{}`：$\tilde{e_t}$ $\widetilde{e_{t-1}}$
 
 ### 加粗 `\textbf{}`
 
@@ -16,7 +12,9 @@ $\tilde{e_t}$ $\widetilde{e_{t-1}}$
 
 $\textbf{ABCD}$
 
-### 无限 `\infty`
+### 无限 `\infty` $\infty$
+
+### 约等于 `\approx` $\approx$
 
 ### 被圈的文本 `\textcircled{}`
 
