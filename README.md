@@ -21,7 +21,8 @@
 - Alice
   - [last-edit](Alice's%20Adventures%20in%20Wonderland/Chapter-1:-Down-the-rabbit-hole.md)
 - Codes
-  - [latex 进阶语法](codes/latex.md)
+  - [LaTeX 进阶语法](codes/latex.md)
+  - [GitHub 相关工具](codes/github.md)
 
 ### Notes
 
