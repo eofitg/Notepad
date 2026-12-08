@@ -16,6 +16,8 @@ $\textbf{ABCD}$
 
 ### 约等于 `\approx` $\approx$
 
+### 向下/上取整数 `\lfloor\rfloor \lceil\rceil` $\lfloor\rfloor$ $\lceil\rceil$
+
 ### 被圈的文本 `\textcircled{}`
 
 ```markdown
