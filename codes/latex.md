@@ -52,6 +52,28 @@ Line 2
 \end{matrix}\right.
 $$
 
+### 左向大括号，但是更标准的分情况方式
+
+```markdown
+\bigoplus_0^n a_i= 
+\begin{cases} 
+n, & n\bmod 4=0\\
+1, & n\bmod 4=1\\
+x+1, & n\bmod 4=2\\
+0, & n\bmod 4=3 
+\end{cases}
+```
+
+$$
+\bigoplus_0^n a_i=
+\begin{cases}
+n, & n\bmod 4=0\\
+1, & n\bmod 4=1\\
+x+1, & n\bmod 4=2\\
+0, & n\bmod 4=3
+\end{cases}
+$$
+
 ### 双括号包裹矩阵
 
 ```markdown
