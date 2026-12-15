@@ -36,6 +36,60 @@ $\textcircled{\small 1}$
 ① ② ③ ④ ⑤ ⑥ ⑦ ⑧ ⑨ ⓪
 ```
 
+### 多行公式
+
+#### 等号居中对齐
+
+```markdown
+\begin{align*}
+2x + 3 &= 7\\ 
+2x &= 4\\ 
+x &= 2
+\end{align*}
+```
+
+$$
+\begin{align*}
+2x + 3 &= 7\\ 
+2x &= 4\\ 
+x &= 2
+\end{align*}
+$$
+
+#### 每行居中对齐
+
+```markdown
+\begin{gather*}
+x + y = 5\\
+x - y = 1
+\end{gather*}
+```
+
+$$
+\begin{gather*}
+x + y = 5\\
+x - y = 1
+\end{gather*}
+$$
+
+#### 不带星号的 `align` 会给每一行编号
+
+```markdown
+\begin{align}
+E &= mc^2\\
+F &= ma
+\end{align}
+```
+
+$$
+\begin{align}
+E &= mc^2\\ 
+F &= ma
+\end{align}
+$$
+
+> 有的渲染器不支持，可以在行前加 `\tag{i}` 实现类似效果
+
 ### 左向大括号
 
 ```markdown
