@@ -23,6 +23,7 @@
 - Codes
   - [LaTeX 进阶语法](codes/latex.md)
   - [GitHub 相关工具](codes/github.md)
+  - [Tampermonkey Scripts 油猴脚本](codes/tampermonkey.md)
 
 ### Notes
 
