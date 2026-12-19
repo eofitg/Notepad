@@ -1,3 +1,18 @@
+### 文本大小调整
+
+从小到大的顺序
+
+- `\tiny` $\tiny It's\ a\ brave\ new\ world\ you're\ heading\ to.$
+- `\scriptsize` $\scriptsize It's\ a\ brave\ new\ world\ you're\ heading\ to.$
+- `\small` $\small It's\ a\ brave\ new\ world\ you're\ heading\ to.$
+- `\normalsize` $\normalsize It's\ a\ brave\ new\ world\ you're\ heading\ to.$
+- $\normalsize It's\ a\ brave\ new\ world\ you're\ heading\ to.$
+- `\large` $\large It's\ a\ brave\ new\ world\ you're\ heading\ to.$
+- `\Large` $\Large It's\ a\ brave\ new\ world\ you're\ heading\ to.$
+- `\LARGE` $\LARGE It's\ a\ brave\ new\ world\ you're\ heading\ to.$
+- `\huge` $\huge It's\ a\ brave\ new\ world\ you're\ heading\ to.$
+- `\Huge` $\Huge It's\ a\ brave\ new\ world\ you're\ heading\ to.$
+
 ### 特殊头
 
 尖头 `\hat{}`：$\hat{\beta_0}$
